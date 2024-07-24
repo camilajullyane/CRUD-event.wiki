@@ -1,5 +1,7 @@
 # Regras de negócio
 
+https://code-with-me.global.jetbrains.com/hejwzGPuVRVhs0nqlRNGug#p=IU&fp=11FC6B9E9D95E5B6B24B117B51BD0F5CC91CF17C92931151C1F7266B99110CD9&newUi=true
+
 ## Usuários:
 * CPF e email únicos
 * Cada usuário pode entrar e criar um evento
