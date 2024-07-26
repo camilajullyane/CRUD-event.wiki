@@ -1,6 +1,6 @@
 # Regras de negócio
 
-https://code-with-me.global.jetbrains.com/lPZNk26kJf0zKDBCo5MvKQ#p=IU&fp=9107903BD7DA0A4870CC00F0D52F1D2DBBD1E7A64834E15BC88647AF47650B87&newUi=true
+https://code-with-me.global.jetbrains.com/zCptpamx2i6rWESdceS3bQ#p=IU&fp=55CC2992D00BC838F39541BB8C68402CB5894FB3185D7EDFD3531FBD1203752C&newUi=true
 
 ## Usuários:
 * CPF e email únicos
